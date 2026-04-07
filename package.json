@@ -1,0 +1,28 @@
+{
+  "name": "feedback-digest",
+  "version": "1.0.0",
+  "description": "Multi-source user feedback aggregator with AI summaries and feature request tracking",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "seed": "node src/seed.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "better-sqlite3": "^11.1.2",
+    "node-cron": "^3.0.3",
+    "dotenv": "^16.4.5",
+    "uuid": "^10.0.0",
+    "cors": "^2.8.5",
+    "natural": "^8.0.1",
+    "axios": "^1.7.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}
